@@ -8,5 +8,5 @@
  ![](https://files.catbox.moe/wfz134.gif)
 i have no dni! ദ്ദി๑>؂•̀๑ i block freely ![](https://files.catbox.moe/efjezw.gif)
 ![](https://files.catbox.moe/h5krav.gif) i am a minor!! dont b weird please,,, 
-i love talking 2 people!!! ![](https://64.media.tumblr.com/16dd93498727c4fe52fe2199caceea45/6197d7972363a95b-7b/s250x400/79d9252c5138ca4ec99aec99df57afea8b536e69.gifv)
+i love talking 2 people!!! ![](https://files.catbox.moe/z3e73i.gif)
 ![](https://files.catbox.moe/6ga3pr.png)
