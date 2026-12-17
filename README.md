@@ -7,6 +7,6 @@
 ![](https://64.media.tumblr.com/ca19ed0d7a3307b38bb151ceecbd5c72/33e303a0a53fdde0-d3/s75x75_c1/aca646874d543ae4498bfbc80959faa8901ea5be.gif) i LOVE my boyfriend! hello rex..!  (≧ ◡ ≦) /
  ![](https://files.catbox.moe/wfz134.gif)
 　 i have no dni! ദ്ദി๑>؂•̀๑) i block freely
-![](https://files.catbox.moe/h5krav.gif) i am a minor!! dont b weird
-ask 4 socials!!! ![](https://www.tumblr.com/conjointed/833302614377627648/random-colorful-blinkie-assortment-f2u)
+![](https://files.catbox.moe/h5krav.gif) i am a minor!! dont b weird please 
+i love talking 2 people!!! ![](https://64.media.tumblr.com/a16082cb791c600c2b02f64cc38a29c9/743532f1747b4ee1-be/s75x75_c1/9ca8dcec4f955fb9238e875b8ab62d78d74aae3b.gif)
 ![](https://files.catbox.moe/6ga3pr.png)
