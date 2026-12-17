@@ -1,6 +1,7 @@
 ![](https://files.catbox.moe/6ga3pr.png)
+![](https://files.catbox.moe/s2gqez.gif)
 　EVERYTHING IS AWESOME! ヾ(＾ ∇ ＾)
 ![](https://files.catbox.moe/wfz134.gif)
 　kayden, rhys, emmet! ![](https://files.catbox.moe/vvvswq.gif) he/him ^_^
-![](https://files.catbox.moe/to9091.gif) emmet fictionkin !!
+![](https://files.catbox.moe/to9091.gif) emmet fictionkin !! ![](https://64.media.tumblr.com/4d0765f6c4378d6888aa0e0771764270/a3eaad4bdf56da1a-23/s75x75_c1/31106155c75cc783eb620ec68ca52cf2dc071051.gifv)
 ![](https://files.catbox.moe/6ga3pr.png)
