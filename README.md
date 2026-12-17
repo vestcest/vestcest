@@ -1,2 +1,4 @@
-![](https://files.catbox.moe/s2gqez.gif)
-EVERYTHING IS AWESOME! 
+![](https://files.catbox.moe/6ga3pr.png)
+　EVERYTHING IS AWESOME! ヾ(＾ ∇ ＾)
+![](https://files.catbox.moe/wfz134.gif)
+　kayden, rhys, emmet! ![](https://files.catbox.moe/vvvswq.gif) he/him
